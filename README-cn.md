@@ -1,13 +1,6 @@
-> - News - Oct 30th
+> - News - Oct 30th：:no_entry: 太逆天了，刚发现国内不让用 wandb 了！学术无国界，就不让你用 :(
 >
->   1. 我们重构了模型的 [inference 接口](#示例脚本)，并支持输入多个 cif 文件或包含多个结构数据的 json 文件；
->   2. inference 脚本优化，兼容旧推理脚本。
->
-> - News - July 9th
->
->   我们新增了关于 `Atomic Descriptor` 模块的完整代码和使用说明，该模块是一个独立于模型训练的数据准备过程，研究者可以根据 [*mendeleev*](https://mendeleev.readthedocs.io/en/stable/data.html) 提供的多样化的原子物理属性来自定义用于初始化 GNN 中的节点表示，类似于我提供的 [*atom_features(116d)_update01.json*](https://github.com/JieCoa/AtomNet/blob/main/AtomNet/dataset/json/atom_features(116d)_update01.json)。
->
->   **Note**: 不同的物理属性数据的获取方式不同，具体见 [*mendeleev*](https://mendeleev.readthedocs.io/en/stable/data.html) 文档，我提供的示例代码仅涉及部分属性的获取。
+>   <img src="http://typora-image-management.oss-cn-hangzhou.aliyuncs.com/img_260809/image-20261205165843329.png" alt="image-20261205165843329" style="zoom:50%;" />
 
 # Physics-informed graph neural network representation learning for crystal property prediction
 

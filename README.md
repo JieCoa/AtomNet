@@ -1,16 +1,9 @@
 **[ <u>English</u> ]**  [[ 中文 ]](./README-cn.md)
 
-> - News - Oct 30th
+> - News - Oct 30th：:no_entry: Please ensure that your IP location is not blocked before using wandb.
 >
->   1. We have refactored the [inference interface](#example-script) to support multiple CIF files or a JSON file containing multiple crystal structures.
->   2. Inference commands have been simplified while retaining support for legacy inference commands.
->
-> - News - July 9th
->
->   We have added the complete code and usage instructions for the `Atomic Descriptor` module. This module is a data preparation process independent of model training. Researchers can customize the node representations used to initialize GNNs based on the diverse atomic physical properties provided by [*mendeleev*](https://mendeleev.readthedocs.io/en/stable/data.html), similar to the [*atom_features(116d)_update01.json*](https://github.com/JieCoa/AtomNet/blob/main/AtomNet/dataset/json/atom_features(116d)_update01.json) I provided.
->
->   Note: Different physical property data are obtained through different methods. For details, please refer to the [*mendeleev*](https://mendeleev.readthedocs.io/en/stable/data.html) documentation. The sample code I provided only involves the retrieval of some properties.
->
+>   <img src="http://typora-image-management.oss-cn-hangzhou.aliyuncs.com/img_260809/image-20261205165843329.png" alt="image-20261205165843329" style="zoom:50%;" />
+> 
 
 # Physics-informed graph neural network representation learning for crystal property prediction
 
